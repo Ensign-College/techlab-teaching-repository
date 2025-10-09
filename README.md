@@ -13,6 +13,7 @@ This is a teaching repository where TechLab members can learn and practice:
 ## TechLab Members
 
 - scmurdock
+- techlabta06
 
 ### How to Add Yourself
 
