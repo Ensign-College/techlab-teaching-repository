@@ -14,6 +14,7 @@ This is a teaching repository where TechLab members can learn and practice:
 
 - scmurdock
 - techlabta05
+- techlabta06
 
 ### How to Add Yourself
 
