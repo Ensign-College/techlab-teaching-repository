@@ -1,0 +1,6 @@
+# CODEOWNERS file for TechLab Teaching Repository
+# This file defines who is responsible for code review and approval of changes
+# Learn more: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Default owner for everything in the repo
+* @scmurdock
