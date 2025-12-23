@@ -29,7 +29,7 @@ If you're a TechLab member, please add your GitHub username to the list above an
 - [About pull requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)
 
 ### Steps to Add Your Username:
-1. Fork this repository
+1. Clone this repository
 2. Edit the README.md file
 3. Add your GitHub username to the TechLab Members list
 4. Commit your changes
